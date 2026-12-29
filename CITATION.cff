@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8262: interactive labs for Decision support systems (UMH Master's Degree in Computational Statistics and Data Science for Decision Making)"
+version: "1.0.0"
+doi: "10.5281/zenodo.25769739"
+license: MIT
+url: "https://campusia-mastercienciadatos.github.io/umh8262/"
+repository-code: "https://github.com/campusia-mastercienciadatos/umh8262"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Sánchez Soriano"
+    given-names: "Joaquín"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-0458-2971"
+  - family-names: "Polotskaya"
+    given-names: "Kristina"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-6116-6368"
+  - family-names: "Rabasa Dolado"
+    given-names: "Alejandro"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-6243-9831"
+keywords:
+  - decision support systems
+  - decision theory
+  - classification rules
+  - rule engine
+  - value of information
+  - linear programming
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor

@@ -1,0 +1,107 @@
+{
+ "codigo": "8262",
+ "version": "1.0.0",
+ "asignatura": {
+  "es": "Sistemas de apoyo a la decisión",
+  "en": "Decision support systems",
+  "pt": "Sistemas de apoio à decisão"
+ },
+ "title": {
+  "es": "umh8262 · Sistemas de apoyo a la decisión",
+  "en": "umh8262 · Decision support systems",
+  "pt": "umh8262 · Sistemas de apoio à decisão"
+ },
+ "eyebrow": {
+  "es": "UMH 8262 · Máster Universitario en Estadística Computacional y Ciencia de Datos para la Toma de Decisiones",
+  "en": "UMH 8262 · Master's Degree in Computational Statistics and Data Science for Decision Making",
+  "pt": "UMH 8262 · Mestrado Universitário em Estatística Computacional e Ciência de Dados para a Tomada de Decisões"
+ },
+ "h1": {
+  "es": "Del dato y del modelo <em>a una decisión que puedes defender</em>",
+  "en": "From data and models <em>to a decision you can defend</em>",
+  "pt": "Dos dados e dos modelos <em>a uma decisão que pode defender</em>"
+ },
+ "lede": {
+  "es": "Siete laboratorios sobre sistemas de apoyo a la decisión: clasifica casos, edita una matriz de pagos, calcula cuánto vale la información, mueve recursos en un modelo, construye reglas con datos, ordénalas en un motor y elige el umbral que menos cuesta. Primero predices, luego lo compruebas y después practicas con retos corregidos por código. Funciona sin clave de IA.",
+  "en": "Seven labs on decision support systems: classify cases, edit a payoff matrix, work out what information is worth, move resources in a model, build rules from data, order them in an engine and choose the cheapest threshold. First you predict, then you check, and then you practise with challenges marked by code. Works without an AI key.",
+  "pt": "Sete laboratórios sobre sistemas de apoio à decisão: classifique casos, edite uma matriz de ganhos, calcule quanto vale a informação, mova recursos num modelo, construa regras com dados, ordene-as num motor e escolha o limiar que menos custa. Primeiro prevê, depois comprova e a seguir pratica com desafios corrigidos por código. Funciona sem chave de IA."
+ },
+ "que": {
+  "es": "Siete laboratorios interactivos de apoyo a Sistemas de apoyo a la decisión (UMH 8262): tipos y partes de un DSS, decisión con incertidumbre y con riesgo, un modelo lineal, reglas de clasificación, motor de reglas y umbral de decisión.",
+  "en": "Seven interactive labs supporting Decision support systems (UMH 8262): types and parts of a DSS, decision under uncertainty and under risk, a linear model, classification rules, a rule engine and a decision threshold.",
+  "pt": "Sete laboratórios interativos de apoio a Sistemas de apoio à decisão (UMH 8262): tipos e partes de um DSS, decisão com incerteza e com risco, um modelo linear, regras de classificação, motor de regras e limiar de decisão."
+ },
+ "modelo": {
+  "es": "Los casos, clientes y costes son simulados y los modelos son pequeños para poder calcularlos a mano. No sirven para tomar decisiones reales.",
+  "en": "The cases, customers and costs are simulated and the models are small so that they can be worked out by hand. They are not meant for real decisions.",
+  "pt": "Os casos, clientes e custos são simulados e os modelos são pequenos para poderem ser calculados à mão. Não servem para tomar decisões reais."
+ },
+ "tutor": "Recuerda que un DSS apoya a quien decide y no lo sustituye, y que una regla con mucha confianza no demuestra una causa.",
+ "desc": {
+  "es": "Tipos de DSS, matrices de pagos, valor de la información, modelo lineal, reglas de clasificación, motor de reglas y umbral de decisión.",
+  "en": "Types of DSS, payoff matrices, value of information, linear model, classification rules, rule engine and decision threshold.",
+  "pt": "Tipos de DSS, matrizes de ganhos, valor da informação, modelo linear, regras de classificação, motor de regras e limiar de decisão."
+ },
+ "icono": "target",
+ "autores": [
+  {
+   "nombre": "Fernando",
+   "apellidos": "Borrás Rocher",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5519-4573"
+  },
+  {
+   "nombre": "Joaquín",
+   "apellidos": "Sánchez Soriano",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-0458-2971"
+  },
+  {
+   "nombre": "Kristina",
+   "apellidos": "Polotskaya",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-6116-6368"
+  },
+  {
+   "nombre": "Alejandro",
+   "apellidos": "Rabasa Dolado",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-6243-9831"
+  }
+ ],
+ "guia": {
+  "ra_es": [
+   "Conocer los principios en los que se fundamentan los DSS.",
+   "Reconocer las diferentes taxonomías de los DSS.",
+   "Distinguir entre los enfoques Data-Driven y Model-Driven.",
+   "Conocer diferentes herramientas y principios matemáticos en los que se basan los diferentes tipos de DSS.",
+   "Diseñar la posible implementación e implantación de un DSS.",
+   "Identificar los sistemas de reglas como núcleo del motor de un DSS Data-Driven.",
+   "Analizar casos reales de aplicación de DSS a diferentes ámbitos productivos."
+  ],
+  "ra_en": [
+   "Know the principles on which the DSS is based.",
+   "Recognize the different taxonomies of the DSS.",
+   "Distinguish between the Data-Driven and Model-Driven approaches.",
+   "Know different mathematical tools and principles on which the different types of DSS are based.",
+   "Design the possible implementation and implementation of a DSS.",
+   "Identify the rule systems as the core of the DSS Data-Driven engine.",
+   "Analyze real cases of application of DSS to different productive areas."
+  ],
+  "ud_es": [
+   "Introducción. Conceptos básicos y taxonomía de los Sistemas de Apoyo a la Decisión (DSS)",
+   "Herramientas matemáticas para DSS basado en modelos y basado en datos",
+   "Aplicaciones informáticas DSS y cómo implementarlas",
+   "Reglas de Clasificación como motor de un DSS",
+   "Aplicaciones reales de DSS"
+  ],
+  "ud_en": [
+   "Introduction. Basic Concepts and Taxonomy for Decision Support Systems (DSS)",
+   "Mathematical Tools for Model-Driven and Data-Driven DSS",
+   "DSS Computer Applications and how to be implemented",
+   "Classification Rules as DSS engine",
+   "DSS in practice"
+  ],
+  "val": "18/06/2026"
+ }
+}
